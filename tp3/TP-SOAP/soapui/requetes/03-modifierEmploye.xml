@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<env:Envelope
+    xmlns:env="http://www.w3.org/2003/05/soap-envelope"
+    xmlns:et="http://ensakh.ma/soap">
+    <env:Body>
+        <et:modifierEmploye>
+            <et:id>5</et:id>
+            <et:email>adil.qaba@gmail.com</et:email>
+            <et:departement>Direction des Systèmes d'Information</et:departement>
+        </et:modifierEmploye>
+    </env:Body>
+</env:Envelope>

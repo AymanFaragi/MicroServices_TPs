@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+         https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+    <display-name>TP SOAP - Gestion des employés</display-name>
+
+    <!--
+        Identifiants HTTP Basic du service (bonus, Question 11).
+        Valeurs pédagogiques : elles sont surchargées par les variables
+        d'environnement SOAP_USER / SOAP_PASSWORD si elles sont définies.
+        Mettre auth.enabled à false pour tester le service sans authentification.
+    -->
+    <context-param>
+        <param-name>auth.enabled</param-name>
+        <param-value>true</param-value>
+    </context-param>
+    <context-param>
+        <param-name>auth.user</param-name>
+        <param-value>admin</param-value>
+    </context-param>
+    <context-param>
+        <param-name>auth.password</param-name>
+        <param-value>soap2026</param-value>
+    </context-param>
+
+</web-app>

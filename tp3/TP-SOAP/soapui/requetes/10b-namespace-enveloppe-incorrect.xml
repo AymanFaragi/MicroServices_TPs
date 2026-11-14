@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soap:Envelope
+    xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
+    xmlns:et="http://ensakh.ma/soap">
+    <soap:Body>
+        <et:getEmploye>
+            <et:id>1</et:id>
+        </et:getEmploye>
+    </soap:Body>
+</soap:Envelope>
