@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Contrat WSDL 1.1 du service de gestion des rendez-vous médicaux.
+    Style document/literal "wrapped", SOAP 1.1 sur HTTP.
+-->
+<definitions
+    xmlns="http://schemas.xmlsoap.org/wsdl/"
+    xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/"
+    xmlns:tns="http://ensakh.ma/rendezvous"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+    targetNamespace="http://ensakh.ma/rendezvous"
+    name="RendezVousService">
+
+    <!-- ===================== 1. Types de données ===================== -->
+    <types>
+        <xsd:schema
+            targetNamespace="http://ensakh.ma/rendezvous"
+            elementFormDefault="qualified">
+
+            <!-- Date au format AAAA-MM-JJ et heure au format HH:MM -->
+            <xsd:simpleType name="Date">
+                <xsd:restriction base="xsd:string">
+                    <xsd:pattern value="\d{4}-\d{2}-\d{2}"/>
+                </xsd:restriction>
+            </xsd:simpleType>
+
+            <xsd:simpleType name="Time">
+                <xsd:restriction base="xsd:string">
+                    <xsd:pattern value="\d{2}:\d{2}"/>
+                </xsd:restriction>
+            </xsd:simpleType>
+
+            <xsd:complexType name="Doctor">
+                <xsd:sequence>
+                    <xsd:element name="doctorId" type="xsd:int"/>
+                    <xsd:element name="firstName" type="xsd:string"/>
+                    <xsd:element name="lastName" type="xsd:string"/>
+                    <xsd:element name="specialty" type="xsd:string"/>
+                    <xsd:element name="city" type="xsd:string"/>
+                    <xsd:element name="phone" type="xsd:string"/>
+                </xsd:sequence>
+            </xsd:complexType>
+
+            <xsd:complexType name="Slot">
+                <xsd:sequence>
+                    <xsd:element name="slotId" type="xsd:int"/>
+                    <xsd:element name="doctorId" type="xsd:int"/>
+                    <xsd:element name="doctorName" type="xsd:string"/>
+                    <xsd:element name="specialty" type="xsd:string"/>
+                    <xsd:element name="city" type="xsd:string"/>
+                    <xsd:element name="date" type="tns:Date"/>
+                    <xsd:element name="startTime" type="tns:Time"/>
+                    <xsd:element name="endTime" type="tns:Time"/>
+                    <xsd:element name="available" type="xsd:boolean"/>
+                </xsd:sequence>
+            </xsd:complexType>
+
+            <!-- Résultat métier d'une réservation (succès ou refus) -->
+            <xsd:simpleType name="BookingStatus">
+                <xsd:restriction base="xsd:string">
+                    <xsd:enumeration value="CONFIRMED"/>
+                    <xsd:enumeration value="SLOT_ALREADY_BOOKED"/>
+                </xsd:restriction>
+            </xsd:simpleType>
+
+            <xsd:complexType name="BookingResult">
+                <xsd:sequence>
+                    <xsd:element name="status" type="tns:BookingStatus"/>
+                    <xsd:element name="message" type="xsd:string"/>
+                    <xsd:element name="appointmentId" type="xsd:string" minOccurs="0"/>
+                    <xsd:element name="slot" type="tns:Slot" minOccurs="0"/>
+                </xsd:sequence>
+            </xsd:complexType>
+
+            <!-- Détail transporté par les SOAP Faults -->
+            <xsd:complexType name="FaultDetail">
+                <xsd:sequence>
+                    <xsd:element name="code" type="xsd:string"/>
+                    <xsd:element name="message" type="xsd:string"/>
+                </xsd:sequence>
+            </xsd:complexType>
+
+            <!-- Éléments racines des messages (style "wrapped") -->
+            <xsd:element name="getDoctor">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element name="doctorId" type="xsd:int"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="getDoctorResponse">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element name="doctor" type="tns:Doctor"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+
+            <!-- Tous les critères sont facultatifs -->
+            <xsd:element name="searchAppointments">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element name="specialty" type="xsd:string" minOccurs="0"/>
+                        <xsd:element name="city" type="xsd:string" minOccurs="0"/>
+                        <xsd:element name="date" type="tns:Date" minOccurs="0"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="searchAppointmentsResponse">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element name="slot" type="tns:Slot" minOccurs="0" maxOccurs="unbounded"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+
+            <xsd:element name="getAvailability">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element name="doctorId" type="xsd:int"/>
+                        <xsd:element name="date" type="tns:Date" minOccurs="0"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="getAvailabilityResponse">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element name="slot" type="tns:Slot" minOccurs="0" maxOccurs="unbounded"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+
+            <xsd:element name="bookAppointment">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element name="slotId" type="xsd:int"/>
+                        <xsd:element name="patientName" type="xsd:string"/>
+                        <xsd:element name="patientPhone" type="xsd:string" minOccurs="0"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="bookAppointmentResponse">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element name="result" type="tns:BookingResult"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+
+            <xsd:element name="serviceFaultDetail" type="tns:FaultDetail"/>
+        </xsd:schema>
+    </types>
+
+    <!-- ===================== 2. Messages ===================== -->
+    <message name="GetDoctorRequest">
+        <part name="parameters" element="tns:getDoctor"/>
+    </message>
+    <message name="GetDoctorResponse">
+        <part name="parameters" element="tns:getDoctorResponse"/>
+    </message>
+
+    <message name="SearchAppointmentsRequest">
+        <part name="parameters" element="tns:searchAppointments"/>
+    </message>
+    <message name="SearchAppointmentsResponse">
+        <part name="parameters" element="tns:searchAppointmentsResponse"/>
+    </message>
+
+    <message name="GetAvailabilityRequest">
+        <part name="parameters" element="tns:getAvailability"/>
+    </message>
+    <message name="GetAvailabilityResponse">
+        <part name="parameters" element="tns:getAvailabilityResponse"/>
+    </message>
+
+    <message name="BookAppointmentRequest">
+        <part name="parameters" element="tns:bookAppointment"/>
+    </message>
+    <message name="BookAppointmentResponse">
+        <part name="parameters" element="tns:bookAppointmentResponse"/>
+    </message>
+
+    <message name="ServiceFault">
+        <part name="fault" element="tns:serviceFaultDetail"/>
+    </message>
+
+    <!-- ===================== 3. Opérations abstraites ===================== -->
+    <portType name="RendezVousPortType">
+        <operation name="getDoctor">
+            <input message="tns:GetDoctorRequest"/>
+            <output message="tns:GetDoctorResponse"/>
+            <fault name="ServiceFault" message="tns:ServiceFault"/>
+        </operation>
+        <operation name="searchAppointments">
+            <input message="tns:SearchAppointmentsRequest"/>
+            <output message="tns:SearchAppointmentsResponse"/>
+            <fault name="ServiceFault" message="tns:ServiceFault"/>
+        </operation>
+        <operation name="getAvailability">
+            <input message="tns:GetAvailabilityRequest"/>
+            <output message="tns:GetAvailabilityResponse"/>
+            <fault name="ServiceFault" message="tns:ServiceFault"/>
+        </operation>
+        <operation name="bookAppointment">
+            <input message="tns:BookAppointmentRequest"/>
+            <output message="tns:BookAppointmentResponse"/>
+            <fault name="ServiceFault" message="tns:ServiceFault"/>
+        </operation>
+    </portType>
+
+    <!-- ===================== 4. Binding SOAP 1.1 ===================== -->
+    <binding name="RendezVousSoapBinding" type="tns:RendezVousPortType">
+        <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+
+        <operation name="getDoctor">
+            <soap:operation soapAction="getDoctor"/>
+            <input><soap:body use="literal"/></input>
+            <output><soap:body use="literal"/></output>
+            <fault name="ServiceFault"><soap:fault name="ServiceFault" use="literal"/></fault>
+        </operation>
+        <operation name="searchAppointments">
+            <soap:operation soapAction="searchAppointments"/>
+            <input><soap:body use="literal"/></input>
+            <output><soap:body use="literal"/></output>
+            <fault name="ServiceFault"><soap:fault name="ServiceFault" use="literal"/></fault>
+        </operation>
+        <operation name="getAvailability">
+            <soap:operation soapAction="getAvailability"/>
+            <input><soap:body use="literal"/></input>
+            <output><soap:body use="literal"/></output>
+            <fault name="ServiceFault"><soap:fault name="ServiceFault" use="literal"/></fault>
+        </operation>
+        <operation name="bookAppointment">
+            <soap:operation soapAction="bookAppointment"/>
+            <input><soap:body use="literal"/></input>
+            <output><soap:body use="literal"/></output>
+            <fault name="ServiceFault"><soap:fault name="ServiceFault" use="literal"/></fault>
+        </operation>
+    </binding>
+
+    <!-- ===================== 5. Adresse du service ===================== -->
+    <service name="RendezVousService">
+        <port name="RendezVousPort" binding="tns:RendezVousSoapBinding">
+            <soap:address location="http://localhost:8081/rendezvous"/>
+        </port>
+    </service>
+
+</definitions>
