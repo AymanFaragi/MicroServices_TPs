@@ -1,0 +1,17 @@
+﻿( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+19:30:42.131 INFO  [           main] TpRabbitmqApplication        : Starting TpRabbitmqApplication v0.0.1-SNAPSHOT using Java 21.0.11 with PID 24716 (C:\adil\GITH\MicroServices_TPs\tp10\tp-rabbitmq\target\tp-rabbitmq-0.0.1-SNAPSHOT.jar started by Ultrapc in C:\adil\GITH\MicroServices_TPs\tp10\tp-rabbitmq)
+19:30:42.133 INFO  [           main] TpRabbitmqApplication        : No active profile set, falling back to 1 default profile: "default"
+19:30:42.860 INFO  [           main] TomcatWebServer              : Tomcat initialized with port 8081 (http)
+19:30:42.869 INFO  [           main] StandardService              : Starting service [Tomcat]
+19:30:42.870 INFO  [           main] StandardEngine               : Starting Servlet engine: [Apache Tomcat/11.0.27]
+19:30:42.916 INFO  [           main] pplicationContextInitializer : Root WebApplicationContext: initialization completed in 742 ms
+19:30:43.293 INFO  [           main] TomcatWebServer              : Tomcat started on port 8081 (http) with context path '/'
+19:30:43.295 INFO  [           main] CachingConnectionFactory     : Attempting to connect to: [localhost:5672]
+19:30:43.325 INFO  [           main] CachingConnectionFactory     : Created new connection: rabbitConnectionFactory#32177fa5:0/SimpleConnection@61ffd148 [delegate=amqp://guest@127.0.0.1:5672/, localPort=59508]
+19:30:43.400 INFO  [           main] TpRabbitmqApplication        : Started TpRabbitmqApplication in 1.53 seconds (process running for 1.887)
+19:30:44.463 INFO  [nio-8081-exec-1] [/]                          : Initializing Spring DispatcherServlet 'dispatcherServlet'
+19:30:44.463 INFO  [nio-8081-exec-1] DispatcherServlet            : Initializing Servlet 'dispatcherServlet'
+19:30:44.464 INFO  [nio-8081-exec-1] DispatcherServlet            : Completed initialization in 1 ms
+19:30:47.986 INFO  [ntContainer#0-1] EmailListener                : [EMAIL] début : Test de panne
+19:30:47.986 INFO  [ntContainer#2-1] SmsListener                  : [SMS] Test de panne
+19:30:47.986 INFO  [ntContainer#1-1] JournalListener              : [JOURNAL] Test de panne

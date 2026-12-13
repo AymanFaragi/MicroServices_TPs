@@ -1,0 +1,166 @@
+﻿( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+20:15:51.297 INFO  [           main] TpKafkaApplication     : Starting TpKafkaApplication v0.0.1-SNAPSHOT using Java 21.0.11 with PID 11448 (C:\adil\GITH\MicroServices_TPs\tp10\tp-kafka\target\tp-kafka-0.0.1-SNAPSHOT.jar started by Ultrapc in C:\adil\GITH\MicroServices_TPs\tp10\tp-kafka)
+20:15:51.298 INFO  [           main] TpKafkaApplication     : No active profile set, falling back to 1 default profile: "default"
+20:15:51.810 INFO  [           main] TomcatWebServer        : Tomcat initialized with port 8082 (http)
+20:15:51.817 INFO  [           main] StandardService        : Starting service [Tomcat]
+20:15:51.817 INFO  [           main] StandardEngine         : Starting Servlet engine: [Apache Tomcat/11.0.27]
+20:15:51.854 INFO  [           main] tionContextInitializer : Root WebApplicationContext: initialization completed in 527 ms
+20:15:52.127 INFO  [           main] AbstractConfig         : AdminClientConfig values: 
+20:15:52.212 INFO  [           main] AppInfoParser          : Kafka version: 4.4.0
+20:15:52.212 INFO  [           main] AppInfoParser          : Kafka commitId: 1156b2752aaa28ea
+20:15:52.212 INFO  [           main] AppInfoParser          : Kafka startTimeMs: 1797102952211
+20:15:52.393 INFO  [           main] Metrics                : Metrics scheduler closed
+20:15:52.393 INFO  [           main] Metrics                : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+20:15:52.393 INFO  [           main] Metrics                : Metrics reporters closed
+20:15:52.394 INFO  [p-kafka-admin-0] AppInfoParser          : App info kafka.admin.client for tp-kafka-admin-0 unregistered
+20:15:52.397 INFO  [p-kafka-admin-0] Metrics                : Metrics scheduler closed
+20:15:52.397 INFO  [p-kafka-admin-0] Metrics                : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+20:15:52.397 INFO  [p-kafka-admin-0] Metrics                : Metrics reporters closed
+20:15:52.404 INFO  [           main] TomcatWebServer        : Tomcat started on port 8082 (http) with context path '/'
+20:15:52.417 INFO  [           main] AbstractConfig         : ConsumerConfig values: 
+20:15:52.434 INFO  [           main] KafkaMetricsCollector  : initializing Kafka metrics collector
+20:15:52.449 INFO  [           main] ClassicKafkaConsumer   : [Consumer clientId=consumer-affichage-1, groupId=affichage] 
+****************************************************************
+* The consumer rebalance protocol (KIP-848) is production-ready!
+* Set the consumer configuration group.protocol=consumer to try it out.
+* See https://kafka.apache.org/documentation/#consumer_rebalance_protocol
+****************************************************************
+20:15:52.460 INFO  [           main] AppInfoParser          : Kafka version: 4.4.0
+20:15:52.461 INFO  [           main] AppInfoParser          : Kafka commitId: 1156b2752aaa28ea
+20:15:52.461 INFO  [           main] AppInfoParser          : Kafka startTimeMs: 1797102952460
+20:15:52.462 INFO  [           main] ClassicKafkaConsumer   : [Consumer clientId=consumer-affichage-1, groupId=affichage] Subscribed to topic(s): tp.mesures
+20:15:52.465 INFO  [           main] AbstractConfig         : ConsumerConfig values: 
+20:15:52.466 INFO  [           main] KafkaMetricsCollector  : initializing Kafka metrics collector
+20:15:52.472 INFO  [           main] ClassicKafkaConsumer   : [Consumer clientId=consumer-alertes-2, groupId=alertes] 
+****************************************************************
+* The consumer rebalance protocol (KIP-848) is production-ready!
+* Set the consumer configuration group.protocol=consumer to try it out.
+* See https://kafka.apache.org/documentation/#consumer_rebalance_protocol
+****************************************************************
+20:15:52.473 INFO  [           main] AppInfoParser          : Kafka version: 4.4.0
+20:15:52.473 INFO  [           main] AppInfoParser          : Kafka commitId: 1156b2752aaa28ea
+20:15:52.473 INFO  [           main] AppInfoParser          : Kafka startTimeMs: 1797102952473
+20:15:52.474 INFO  [           main] ClassicKafkaConsumer   : [Consumer clientId=consumer-alertes-2, groupId=alertes] Subscribed to topic(s): tp.mesures
+20:15:52.481 INFO  [ntainer#0-0-C-1] Metadata               : [Consumer clientId=consumer-affichage-1, groupId=affichage] Cluster ID: MkU3OEVBNTcwNTJENDM2Qk
+20:15:52.481 INFO  [ntainer#1-0-C-1] Metadata               : [Consumer clientId=consumer-alertes-2, groupId=alertes] Cluster ID: MkU3OEVBNTcwNTJENDM2Qk
+20:15:52.485 INFO  [ntainer#1-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-alertes-2, groupId=alertes] Discovered group coordinator localhost:39093 (id: +2 rack: null isFenced: false)
+20:15:52.485 INFO  [ntainer#0-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-affichage-1, groupId=affichage] Discovered group coordinator localhost:39093 (id: +2 rack: null isFenced: false)
+20:15:52.486 INFO  [ntainer#1-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-alertes-2, groupId=alertes] (Re-)joining group
+20:15:52.486 INFO  [ntainer#0-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-affichage-1, groupId=affichage] (Re-)joining group
+20:15:52.494 INFO  [           main] TpKafkaApplication     : Started TpKafkaApplication in 1.406 seconds (process running for 1.68)
+20:15:52.500 INFO  [ntainer#1-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-alertes-2, groupId=alertes] Request joining group due to: need to re-join with the given member-id: consumer-alertes-2-a7a1e581-0d5f-4756-b265-976d28f3ae3f
+20:15:52.500 INFO  [ntainer#0-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-affichage-1, groupId=affichage] Request joining group due to: need to re-join with the given member-id: consumer-affichage-1-63af6392-b84f-4037-94f1-411c4d428411
+20:15:52.501 INFO  [ntainer#1-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-alertes-2, groupId=alertes] (Re-)joining group
+20:15:52.501 INFO  [ntainer#0-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-affichage-1, groupId=affichage] (Re-)joining group
+20:15:52.502 INFO  [   scheduling-1] AbstractConfig         : ProducerConfig values: 
+20:15:52.503 INFO  [   scheduling-1] KafkaMetricsCollector  : initializing Kafka metrics collector
+20:15:52.509 INFO  [   scheduling-1] KafkaProducer          : [Producer clientId=tp-kafka-producer-1] Instantiated an idempotent producer.
+20:15:52.509 INFO  [ntainer#0-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-affichage-1, groupId=affichage] Successfully joined group with generation Generation{generationId=14, memberId='consumer-affichage-1-63af6392-b84f-4037-94f1-411c4d428411', protocol='range'}
+20:15:52.509 INFO  [ntainer#1-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-alertes-2, groupId=alertes] Successfully joined group with generation Generation{generationId=14, memberId='consumer-alertes-2-a7a1e581-0d5f-4756-b265-976d28f3ae3f', protocol='range'}
+20:15:52.514 INFO  [ntainer#0-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-affichage-1, groupId=affichage] Finished assignment for group at generation 14: {consumer-affichage-1-63af6392-b84f-4037-94f1-411c4d428411=Assignment(partitions=[tp.mesures-0, tp.mesures-1, tp.mesures-2, tp.mesures-3])}
+20:15:52.514 INFO  [ntainer#1-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-alertes-2, groupId=alertes] Finished assignment for group at generation 14: {consumer-alertes-2-a7a1e581-0d5f-4756-b265-976d28f3ae3f=Assignment(partitions=[tp.mesures-0, tp.mesures-1, tp.mesures-2, tp.mesures-3])}
+20:15:52.519 INFO  [   scheduling-1] AppInfoParser          : Kafka version: 4.4.0
+20:15:52.519 INFO  [   scheduling-1] AppInfoParser          : Kafka commitId: 1156b2752aaa28ea
+20:15:52.519 INFO  [   scheduling-1] AppInfoParser          : Kafka startTimeMs: 1797102952519
+20:15:52.527 INFO  [afka-producer-1] Metadata               : [Producer clientId=tp-kafka-producer-1] Cluster ID: MkU3OEVBNTcwNTJENDM2Qk
+20:15:52.527 INFO  [afka-producer-1] TransactionManager     : [Producer clientId=tp-kafka-producer-1] ProducerId set to 4 with epoch 0
+20:15:52.623 INFO  [ntainer#0-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-affichage-1, groupId=affichage] Successfully synced group in generation Generation{generationId=14, memberId='consumer-affichage-1-63af6392-b84f-4037-94f1-411c4d428411', protocol='range'}
+20:15:52.623 INFO  [ntainer#1-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-alertes-2, groupId=alertes] Successfully synced group in generation Generation{generationId=14, memberId='consumer-alertes-2-a7a1e581-0d5f-4756-b265-976d28f3ae3f', protocol='range'}
+20:15:52.623 INFO  [ntainer#1-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-alertes-2, groupId=alertes] Notifying assignor about the new Assignment(partitions=[tp.mesures-0, tp.mesures-1, tp.mesures-2, tp.mesures-3])
+20:15:52.623 INFO  [ntainer#0-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-affichage-1, groupId=affichage] Notifying assignor about the new Assignment(partitions=[tp.mesures-0, tp.mesures-1, tp.mesures-2, tp.mesures-3])
+20:15:52.625 INFO  [ntainer#1-0-C-1] balanceListenerInvoker : [Consumer clientId=consumer-alertes-2, groupId=alertes] Adding newly assigned partitions: [tp.mesures-0, tp.mesures-1, tp.mesures-2, tp.mesures-3]
+20:15:52.625 INFO  [ntainer#0-0-C-1] balanceListenerInvoker : [Consumer clientId=consumer-affichage-1, groupId=affichage] Adding newly assigned partitions: [tp.mesures-0, tp.mesures-1, tp.mesures-2, tp.mesures-3]
+20:15:52.631 INFO  [ntainer#0-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-affichage-1, groupId=affichage] Found no committed offset for partition tp.mesures-3
+20:15:52.631 INFO  [ntainer#1-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-alertes-2, groupId=alertes] Found no committed offset for partition tp.mesures-3
+20:15:52.631 INFO  [ntainer#1-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-alertes-2, groupId=alertes] Found no committed offset for partition tp.mesures-0
+20:15:52.631 INFO  [ntainer#0-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-affichage-1, groupId=affichage] Found no committed offset for partition tp.mesures-0
+20:15:52.633 INFO  [ntainer#0-0-C-1] ConsumerUtils          : Setting offset for partition tp.mesures-2 to the committed offset FetchPosition{offset=140, offsetEpoch=Optional[3], currentLeader=LeaderAndEpoch{leader=Optional[localhost:39093 (id: 2 rack: null isFenced: false)], epoch=4}}
+20:15:52.633 INFO  [ntainer#1-0-C-1] ConsumerUtils          : Setting offset for partition tp.mesures-2 to the committed offset FetchPosition{offset=140, offsetEpoch=Optional[3], currentLeader=LeaderAndEpoch{leader=Optional[localhost:39093 (id: 2 rack: null isFenced: false)], epoch=4}}
+20:15:52.635 INFO  [ntainer#1-0-C-1] ConsumerUtils          : Setting offset for partition tp.mesures-1 to the committed offset FetchPosition{offset=290, offsetEpoch=Optional[3], currentLeader=LeaderAndEpoch{leader=Optional[localhost:39093 (id: 2 rack: null isFenced: false)], epoch=4}}
+20:15:52.635 INFO  [ntainer#0-0-C-1] ConsumerUtils          : Setting offset for partition tp.mesures-1 to the committed offset FetchPosition{offset=290, offsetEpoch=Optional[3], currentLeader=LeaderAndEpoch{leader=Optional[localhost:39093 (id: 2 rack: null isFenced: false)], epoch=4}}
+20:15:52.635 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 27.2°C -> partition=2 offset=140
+20:15:52.642 INFO  [ntainer#0-0-C-1] SubscriptionState      : [Consumer clientId=consumer-affichage-1, groupId=affichage] Resetting offset for partition tp.mesures-3 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:39092 (id: 1 rack: null isFenced: false)], epoch=0}}.
+20:15:52.642 INFO  [ntainer#0-0-C-1] SubscriptionState      : [Consumer clientId=consumer-affichage-1, groupId=affichage] Resetting offset for partition tp.mesures-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:39092 (id: 1 rack: null isFenced: false)], epoch=0}}.
+20:15:52.643 INFO  [ntainer#1-0-C-1] SubscriptionState      : [Consumer clientId=consumer-alertes-2, groupId=alertes] Resetting offset for partition tp.mesures-3 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:39092 (id: 1 rack: null isFenced: false)], epoch=0}}.
+20:15:52.643 INFO  [ntainer#1-0-C-1] SubscriptionState      : [Consumer clientId=consumer-alertes-2, groupId=alertes] Resetting offset for partition tp.mesures-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:39092 (id: 1 rack: null isFenced: false)], epoch=0}}.
+20:15:52.643 INFO  [ntainer#1-0-C-1] ssageListenerContainer : alertes: partitions assigned: [tp.mesures-0, tp.mesures-1, tp.mesures-2, tp.mesures-3]
+20:15:52.643 INFO  [ntainer#0-0-C-1] ssageListenerContainer : affichage: partitions assigned: [tp.mesures-0, tp.mesures-1, tp.mesures-2, tp.mesures-3]
+20:15:52.657 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=140 valeur=27.2
+20:15:53.558 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-1 25.6°C -> partition=1 offset=290
+20:15:53.559 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-1 partition=1 offset=290 valeur=25.6
+20:15:54.518 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 23.2°C -> partition=2 offset=141
+20:15:54.518 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=141 valeur=23.2
+20:15:55.512 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-1 33.5°C -> partition=1 offset=291
+20:15:55.513 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-1 partition=1 offset=291 valeur=33.5
+20:15:55.513 WARN  [ntainer#1-0-C-1] MesureListener         : [ALERTE] capteur=CAPT-1 : 33.5°C
+20:15:56.518 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-2 34.1°C -> partition=1 offset=292
+20:15:56.518 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-2 partition=1 offset=292 valeur=34.1
+20:15:56.518 WARN  [ntainer#1-0-C-1] MesureListener         : [ALERTE] capteur=CAPT-2 : 34.1°C
+20:15:57.509 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-2 22.1°C -> partition=1 offset=293
+20:15:57.510 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-2 partition=1 offset=293 valeur=22.1
+20:15:58.517 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-1 33.5°C -> partition=1 offset=294
+20:15:58.518 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-1 partition=1 offset=294 valeur=33.5
+20:15:58.518 WARN  [ntainer#1-0-C-1] MesureListener         : [ALERTE] capteur=CAPT-1 : 33.5°C
+20:15:59.510 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 26.4°C -> partition=2 offset=142
+20:15:59.510 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=142 valeur=26.4
+20:16:00.517 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-1 29.9°C -> partition=1 offset=295
+20:16:00.517 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-1 partition=1 offset=295 valeur=29.9
+20:16:01.509 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-2 31.7°C -> partition=1 offset=296
+20:16:01.510 WARN  [ntainer#1-0-C-1] MesureListener         : [ALERTE] capteur=CAPT-2 : 31.7°C
+20:16:01.510 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-2 partition=1 offset=296 valeur=31.7
+20:16:02.517 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-2 21.8°C -> partition=1 offset=297
+20:16:02.517 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-2 partition=1 offset=297 valeur=21.8
+20:16:03.512 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 35.4°C -> partition=2 offset=143
+20:16:03.512 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=143 valeur=35.4
+20:16:03.512 WARN  [ntainer#1-0-C-1] MesureListener         : [ALERTE] capteur=CAPT-3 : 35.4°C
+20:16:04.519 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-2 20.9°C -> partition=1 offset=298
+20:16:04.519 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-2 partition=1 offset=298 valeur=20.9
+20:16:05.511 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 18.5°C -> partition=2 offset=144
+20:16:05.512 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=144 valeur=18.5
+20:16:06.520 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-1 18.7°C -> partition=1 offset=299
+20:16:06.520 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-1 partition=1 offset=299 valeur=18.7
+20:16:07.512 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-2 20.5°C -> partition=1 offset=300
+20:16:07.512 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-2 partition=1 offset=300 valeur=20.5
+20:16:08.520 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-1 partition=1 offset=301 valeur=32.6
+20:16:08.520 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-1 32.6°C -> partition=1 offset=301
+20:16:08.520 WARN  [ntainer#1-0-C-1] MesureListener         : [ALERTE] capteur=CAPT-1 : 32.6°C
+20:16:09.512 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 19.8°C -> partition=2 offset=145
+20:16:09.513 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=145 valeur=19.8
+20:16:10.519 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=146 valeur=19.0
+20:16:10.519 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 19.0°C -> partition=2 offset=146
+20:16:11.512 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 29.8°C -> partition=2 offset=147
+20:16:11.512 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=147 valeur=29.8
+20:16:12.521 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 29.5°C -> partition=2 offset=148
+20:16:12.521 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=148 valeur=29.5
+20:16:13.514 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 26.9°C -> partition=2 offset=149
+20:16:13.514 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=149 valeur=26.9
+20:16:14.521 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-2 24.2°C -> partition=1 offset=302
+20:16:14.521 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-2 partition=1 offset=302 valeur=24.2
+20:16:15.515 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-1 33.3°C -> partition=1 offset=303
+20:16:15.515 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-1 partition=1 offset=303 valeur=33.3
+20:16:15.515 WARN  [ntainer#1-0-C-1] MesureListener         : [ALERTE] capteur=CAPT-1 : 33.3°C
+20:16:16.521 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-1 18.5°C -> partition=1 offset=304
+20:16:16.521 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-1 partition=1 offset=304 valeur=18.5
+20:16:17.514 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-2 20.8°C -> partition=1 offset=305
+20:16:17.514 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-2 partition=1 offset=305 valeur=20.8
+20:16:18.522 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-1 18.3°C -> partition=1 offset=306
+20:16:18.522 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-1 partition=1 offset=306 valeur=18.3
+20:16:19.515 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-1 27.4°C -> partition=1 offset=307
+20:16:19.515 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-1 partition=1 offset=307 valeur=27.4
+20:16:20.522 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-1 32.8°C -> partition=1 offset=308
+20:16:20.522 WARN  [ntainer#1-0-C-1] MesureListener         : [ALERTE] capteur=CAPT-1 : 32.8°C
+20:16:20.522 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-1 partition=1 offset=308 valeur=32.8
+20:16:21.516 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 18.0°C -> partition=2 offset=150
+20:16:21.516 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=150 valeur=18.0
+20:16:22.523 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 29.9°C -> partition=2 offset=151
+20:16:22.523 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=151 valeur=29.9
+20:16:23.506 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 32.5°C -> partition=2 offset=152
+20:16:23.506 WARN  [ntainer#1-0-C-1] MesureListener         : [ALERTE] capteur=CAPT-3 : 32.5°C
+20:16:23.506 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=152 valeur=32.5
+20:16:24.497 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 30.8°C -> partition=2 offset=153
+20:16:24.498 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=153 valeur=30.8
+20:16:24.498 WARN  [ntainer#1-0-C-1] MesureListener         : [ALERTE] capteur=CAPT-3 : 30.8°C
+20:16:25.498 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 28.2°C -> partition=2 offset=154
+20:16:25.498 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=154 valeur=28.2
+20:16:26.498 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-2 19.7°C -> partition=1 offset=309
+20:16:26.498 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-2 partition=1 offset=309 valeur=19.7

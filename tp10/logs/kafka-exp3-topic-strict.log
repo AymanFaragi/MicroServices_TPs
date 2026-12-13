@@ -1,0 +1,385 @@
+﻿( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+20:13:00.781 INFO  [           main] TpKafkaApplication     : Starting TpKafkaApplication v0.0.1-SNAPSHOT using Java 21.0.11 with PID 21744 (C:\adil\GITH\MicroServices_TPs\tp10\tp-kafka\target\tp-kafka-0.0.1-SNAPSHOT.jar started by Ultrapc in C:\adil\GITH\MicroServices_TPs\tp10\tp-kafka)
+20:13:00.783 INFO  [           main] TpKafkaApplication     : No active profile set, falling back to 1 default profile: "default"
+20:13:01.277 INFO  [           main] TomcatWebServer        : Tomcat initialized with port 8082 (http)
+20:13:01.283 INFO  [           main] StandardService        : Starting service [Tomcat]
+20:13:01.283 INFO  [           main] StandardEngine         : Starting Servlet engine: [Apache Tomcat/11.0.27]
+20:13:01.320 INFO  [           main] tionContextInitializer : Root WebApplicationContext: initialization completed in 510 ms
+20:13:01.585 INFO  [           main] AbstractConfig         : AdminClientConfig values: 
+20:13:01.679 INFO  [           main] AppInfoParser          : Kafka version: 4.4.0
+20:13:01.679 INFO  [           main] AppInfoParser          : Kafka commitId: 1156b2752aaa28ea
+20:13:01.679 INFO  [           main] AppInfoParser          : Kafka startTimeMs: 1797102781678
+20:13:01.880 INFO  [           main] Metrics                : Metrics scheduler closed
+20:13:01.880 INFO  [           main] Metrics                : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+20:13:01.880 INFO  [           main] Metrics                : Metrics reporters closed
+20:13:01.880 INFO  [p-kafka-admin-0] AppInfoParser          : App info kafka.admin.client for tp-kafka-admin-0 unregistered
+20:13:01.884 INFO  [p-kafka-admin-0] Metrics                : Metrics scheduler closed
+20:13:01.884 INFO  [p-kafka-admin-0] Metrics                : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+20:13:01.884 INFO  [p-kafka-admin-0] Metrics                : Metrics reporters closed
+20:13:01.890 INFO  [           main] TomcatWebServer        : Tomcat started on port 8082 (http) with context path '/'
+20:13:01.904 INFO  [           main] AbstractConfig         : ConsumerConfig values: 
+20:13:01.918 INFO  [           main] KafkaMetricsCollector  : initializing Kafka metrics collector
+20:13:01.935 INFO  [           main] ClassicKafkaConsumer   : [Consumer clientId=consumer-affichage-1, groupId=affichage] 
+****************************************************************
+* The consumer rebalance protocol (KIP-848) is production-ready!
+* Set the consumer configuration group.protocol=consumer to try it out.
+* See https://kafka.apache.org/documentation/#consumer_rebalance_protocol
+****************************************************************
+20:13:01.946 INFO  [           main] AppInfoParser          : Kafka version: 4.4.0
+20:13:01.946 INFO  [           main] AppInfoParser          : Kafka commitId: 1156b2752aaa28ea
+20:13:01.946 INFO  [           main] AppInfoParser          : Kafka startTimeMs: 1797102781946
+20:13:01.947 INFO  [           main] ClassicKafkaConsumer   : [Consumer clientId=consumer-affichage-1, groupId=affichage] Subscribed to topic(s): tp.mesures.strict
+20:13:01.951 INFO  [           main] AbstractConfig         : ConsumerConfig values: 
+20:13:01.951 INFO  [           main] KafkaMetricsCollector  : initializing Kafka metrics collector
+20:13:01.958 INFO  [           main] ClassicKafkaConsumer   : [Consumer clientId=consumer-alertes-2, groupId=alertes] 
+****************************************************************
+* The consumer rebalance protocol (KIP-848) is production-ready!
+* Set the consumer configuration group.protocol=consumer to try it out.
+* See https://kafka.apache.org/documentation/#consumer_rebalance_protocol
+****************************************************************
+20:13:01.960 INFO  [           main] AppInfoParser          : Kafka version: 4.4.0
+20:13:01.960 INFO  [           main] AppInfoParser          : Kafka commitId: 1156b2752aaa28ea
+20:13:01.960 INFO  [           main] AppInfoParser          : Kafka startTimeMs: 1797102781960
+20:13:01.960 INFO  [           main] ClassicKafkaConsumer   : [Consumer clientId=consumer-alertes-2, groupId=alertes] Subscribed to topic(s): tp.mesures.strict
+20:13:01.971 INFO  [ntainer#1-0-C-1] Metadata               : [Consumer clientId=consumer-alertes-2, groupId=alertes] Cluster ID: MkU3OEVBNTcwNTJENDM2Qk
+20:13:01.971 INFO  [ntainer#0-0-C-1] Metadata               : [Consumer clientId=consumer-affichage-1, groupId=affichage] Cluster ID: MkU3OEVBNTcwNTJENDM2Qk
+20:13:01.973 INFO  [ntainer#1-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-alertes-2, groupId=alertes] Discovered group coordinator localhost:39092 (id: +1 rack: null isFenced: false)
+20:13:01.973 INFO  [ntainer#0-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-affichage-1, groupId=affichage] Discovered group coordinator localhost:39092 (id: +1 rack: null isFenced: false)
+20:13:01.975 INFO  [ntainer#1-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-alertes-2, groupId=alertes] (Re-)joining group
+20:13:01.975 INFO  [ntainer#0-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-affichage-1, groupId=affichage] (Re-)joining group
+20:13:01.983 INFO  [           main] TpKafkaApplication     : Started TpKafkaApplication in 1.41 seconds (process running for 1.682)
+20:13:01.987 INFO  [ntainer#0-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-affichage-1, groupId=affichage] Request joining group due to: need to re-join with the given member-id: consumer-affichage-1-dbd112f9-8002-4a4a-b312-933d34195564
+20:13:01.987 INFO  [ntainer#1-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-alertes-2, groupId=alertes] Request joining group due to: need to re-join with the given member-id: consumer-alertes-2-e10712ec-f5e1-430f-b552-d515cb4fbb29
+20:13:01.987 INFO  [ntainer#0-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-affichage-1, groupId=affichage] (Re-)joining group
+20:13:01.987 INFO  [ntainer#1-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-alertes-2, groupId=alertes] (Re-)joining group
+20:13:01.992 INFO  [   scheduling-1] AbstractConfig         : ProducerConfig values: 
+20:13:01.992 INFO  [ntainer#0-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-affichage-1, groupId=affichage] Successfully joined group with generation Generation{generationId=10, memberId='consumer-affichage-1-dbd112f9-8002-4a4a-b312-933d34195564', protocol='range'}
+20:13:01.992 INFO  [ntainer#1-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-alertes-2, groupId=alertes] Successfully joined group with generation Generation{generationId=10, memberId='consumer-alertes-2-e10712ec-f5e1-430f-b552-d515cb4fbb29', protocol='range'}
+20:13:01.992 INFO  [   scheduling-1] KafkaMetricsCollector  : initializing Kafka metrics collector
+20:13:01.996 INFO  [ntainer#0-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-affichage-1, groupId=affichage] Finished assignment for group at generation 10: {consumer-affichage-1-dbd112f9-8002-4a4a-b312-933d34195564=Assignment(partitions=[tp.mesures.strict-0, tp.mesures.strict-1, tp.mesures.strict-2, tp.mesures.strict-3])}
+20:13:01.996 INFO  [ntainer#1-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-alertes-2, groupId=alertes] Finished assignment for group at generation 10: {consumer-alertes-2-e10712ec-f5e1-430f-b552-d515cb4fbb29=Assignment(partitions=[tp.mesures.strict-0, tp.mesures.strict-1, tp.mesures.strict-2, tp.mesures.strict-3])}
+20:13:01.998 INFO  [   scheduling-1] KafkaProducer          : [Producer clientId=tp-kafka-producer-1] Instantiated an idempotent producer.
+20:13:02.006 INFO  [   scheduling-1] AppInfoParser          : Kafka version: 4.4.0
+20:13:02.006 INFO  [   scheduling-1] AppInfoParser          : Kafka commitId: 1156b2752aaa28ea
+20:13:02.006 INFO  [   scheduling-1] AppInfoParser          : Kafka startTimeMs: 1797102782006
+20:13:02.007 INFO  [ntainer#1-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-alertes-2, groupId=alertes] Successfully synced group in generation Generation{generationId=10, memberId='consumer-alertes-2-e10712ec-f5e1-430f-b552-d515cb4fbb29', protocol='range'}
+20:13:02.007 INFO  [ntainer#0-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-affichage-1, groupId=affichage] Successfully synced group in generation Generation{generationId=10, memberId='consumer-affichage-1-dbd112f9-8002-4a4a-b312-933d34195564', protocol='range'}
+20:13:02.007 INFO  [ntainer#1-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-alertes-2, groupId=alertes] Notifying assignor about the new Assignment(partitions=[tp.mesures.strict-0, tp.mesures.strict-1, tp.mesures.strict-2, tp.mesures.strict-3])
+20:13:02.007 INFO  [ntainer#0-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-affichage-1, groupId=affichage] Notifying assignor about the new Assignment(partitions=[tp.mesures.strict-0, tp.mesures.strict-1, tp.mesures.strict-2, tp.mesures.strict-3])
+20:13:02.009 INFO  [ntainer#0-0-C-1] balanceListenerInvoker : [Consumer clientId=consumer-affichage-1, groupId=affichage] Adding newly assigned partitions: [tp.mesures.strict-0, tp.mesures.strict-1, tp.mesures.strict-2, tp.mesures.strict-3]
+20:13:02.009 INFO  [ntainer#1-0-C-1] balanceListenerInvoker : [Consumer clientId=consumer-alertes-2, groupId=alertes] Adding newly assigned partitions: [tp.mesures.strict-0, tp.mesures.strict-1, tp.mesures.strict-2, tp.mesures.strict-3]
+20:13:02.014 INFO  [ntainer#1-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-alertes-2, groupId=alertes] Found no committed offset for partition tp.mesures.strict-3
+20:13:02.014 INFO  [ntainer#0-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-affichage-1, groupId=affichage] Found no committed offset for partition tp.mesures.strict-3
+20:13:02.015 INFO  [afka-producer-1] Metadata               : [Producer clientId=tp-kafka-producer-1] Cluster ID: MkU3OEVBNTcwNTJENDM2Qk
+20:13:02.015 INFO  [ntainer#1-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-alertes-2, groupId=alertes] Found no committed offset for partition tp.mesures.strict-0
+20:13:02.015 INFO  [ntainer#0-0-C-1] ConsumerCoordinator    : [Consumer clientId=consumer-affichage-1, groupId=affichage] Found no committed offset for partition tp.mesures.strict-0
+20:13:02.015 INFO  [afka-producer-1] TransactionManager     : [Producer clientId=tp-kafka-producer-1] ProducerId set to 2 with epoch 0
+20:13:02.016 INFO  [ntainer#1-0-C-1] ConsumerUtils          : Setting offset for partition tp.mesures.strict-1 to the committed offset FetchPosition{offset=61, offsetEpoch=Optional[1], currentLeader=LeaderAndEpoch{leader=Optional[localhost:39092 (id: 1 rack: null isFenced: false)], epoch=3}}
+20:13:02.016 INFO  [ntainer#0-0-C-1] ConsumerUtils          : Setting offset for partition tp.mesures.strict-1 to the committed offset FetchPosition{offset=61, offsetEpoch=Optional[1], currentLeader=LeaderAndEpoch{leader=Optional[localhost:39092 (id: 1 rack: null isFenced: false)], epoch=3}}
+20:13:02.017 INFO  [ntainer#1-0-C-1] ConsumerUtils          : Setting offset for partition tp.mesures.strict-2 to the committed offset FetchPosition{offset=28, offsetEpoch=Optional[1], currentLeader=LeaderAndEpoch{leader=Optional[localhost:39092 (id: 1 rack: null isFenced: false)], epoch=3}}
+20:13:02.017 INFO  [ntainer#0-0-C-1] ConsumerUtils          : Setting offset for partition tp.mesures.strict-2 to the committed offset FetchPosition{offset=28, offsetEpoch=Optional[1], currentLeader=LeaderAndEpoch{leader=Optional[localhost:39092 (id: 1 rack: null isFenced: false)], epoch=3}}
+20:13:02.028 INFO  [ntainer#1-0-C-1] SubscriptionState      : [Consumer clientId=consumer-alertes-2, groupId=alertes] Resetting offset for partition tp.mesures.strict-3 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:39092 (id: 1 rack: null isFenced: false)], epoch=0}}.
+20:13:02.028 INFO  [ntainer#0-0-C-1] SubscriptionState      : [Consumer clientId=consumer-affichage-1, groupId=affichage] Resetting offset for partition tp.mesures.strict-3 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:39092 (id: 1 rack: null isFenced: false)], epoch=0}}.
+20:13:02.028 INFO  [ntainer#1-0-C-1] SubscriptionState      : [Consumer clientId=consumer-alertes-2, groupId=alertes] Resetting offset for partition tp.mesures.strict-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:39092 (id: 1 rack: null isFenced: false)], epoch=0}}.
+20:13:02.028 INFO  [ntainer#0-0-C-1] SubscriptionState      : [Consumer clientId=consumer-affichage-1, groupId=affichage] Resetting offset for partition tp.mesures.strict-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:39092 (id: 1 rack: null isFenced: false)], epoch=0}}.
+20:13:02.029 INFO  [ntainer#1-0-C-1] ssageListenerContainer : alertes: partitions assigned: [tp.mesures.strict-0, tp.mesures.strict-1, tp.mesures.strict-2, tp.mesures.strict-3]
+20:13:02.029 INFO  [ntainer#0-0-C-1] ssageListenerContainer : affichage: partitions assigned: [tp.mesures.strict-0, tp.mesures.strict-1, tp.mesures.strict-2, tp.mesures.strict-3]
+20:13:02.061 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-1 18.5°C -> partition=1 offset=61
+20:13:02.068 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-1 partition=1 offset=61 valeur=18.5
+20:13:03.042 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 29.6°C -> partition=2 offset=28
+20:13:03.042 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=28 valeur=29.6
+20:13:04.012 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-1 29.9°C -> partition=1 offset=62
+20:13:04.012 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-1 partition=1 offset=62 valeur=29.9
+20:13:05.006 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-1 18.8°C -> partition=1 offset=63
+20:13:05.006 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-1 partition=1 offset=63 valeur=18.8
+20:13:05.999 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-1 23.6°C -> partition=1 offset=64
+20:13:05.999 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-1 partition=1 offset=64 valeur=23.6
+20:13:07.006 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 22.8°C -> partition=2 offset=29
+20:13:07.007 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=29 valeur=22.8
+20:13:07.998 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 30.6°C -> partition=2 offset=30
+20:13:07.999 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=30 valeur=30.6
+20:13:07.999 WARN  [ntainer#1-0-C-1] MesureListener         : [ALERTE] capteur=CAPT-3 : 30.6°C
+20:13:09.006 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-1 21.6°C -> partition=1 offset=65
+20:13:09.007 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-1 partition=1 offset=65 valeur=21.6
+20:13:09.999 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-2 28.4°C -> partition=1 offset=66
+20:13:09.999 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-2 partition=1 offset=66 valeur=28.4
+20:13:11.006 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-1 30.9°C -> partition=1 offset=67
+20:13:11.007 WARN  [ntainer#1-0-C-1] MesureListener         : [ALERTE] capteur=CAPT-1 : 30.9°C
+20:13:11.007 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-1 partition=1 offset=67 valeur=30.9
+20:13:11.999 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 21.6°C -> partition=2 offset=31
+20:13:11.999 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=31 valeur=21.6
+20:13:12.831 INFO  [ntainer#1-0-C-1] NetworkClient          : [Consumer clientId=consumer-alertes-2, groupId=alertes] Node -2 disconnected.
+20:13:12.831 INFO  [afka-producer-1] NetworkClient          : [Producer clientId=tp-kafka-producer-1] Node -2 disconnected.
+20:13:12.831 INFO  [ntainer#0-0-C-1] NetworkClient          : [Consumer clientId=consumer-affichage-1, groupId=affichage] Node -2 disconnected.
+20:13:13.006 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 21 on topic-partition tp.mesures.strict-1, retrying (2147483646 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:13.129 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 22 on topic-partition tp.mesures.strict-1, retrying (2147483645 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:13.331 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 23 on topic-partition tp.mesures.strict-1, retrying (2147483644 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:13.813 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 24 on topic-partition tp.mesures.strict-1, retrying (2147483643 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:14.000 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 25 on topic-partition tp.mesures.strict-2, retrying (2147483646 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:14.123 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 26 on topic-partition tp.mesures.strict-2, retrying (2147483645 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:14.355 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 27 on topic-partition tp.mesures.strict-2, retrying (2147483644 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:14.727 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 28 on topic-partition tp.mesures.strict-1, retrying (2147483642 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:14.789 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 29 on topic-partition tp.mesures.strict-2, retrying (2147483643 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:15.643 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 30 on topic-partition tp.mesures.strict-1, retrying (2147483641 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:15.643 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 30 on topic-partition tp.mesures.strict-2, retrying (2147483642 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:15.643 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 31 on topic-partition tp.mesures.strict-1, retrying (2147483646 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:16.619 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 32 on topic-partition tp.mesures.strict-1, retrying (2147483640 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:16.650 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 33 on topic-partition tp.mesures.strict-2, retrying (2147483641 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:16.651 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 34 on topic-partition tp.mesures.strict-2, retrying (2147483646 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:17.627 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 35 on topic-partition tp.mesures.strict-1, retrying (2147483639 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:17.627 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 35 on topic-partition tp.mesures.strict-2, retrying (2147483640 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:18.480 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 36 on topic-partition tp.mesures.strict-2, retrying (2147483639 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:18.636 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 37 on topic-partition tp.mesures.strict-1, retrying (2147483638 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:19.473 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 38 on topic-partition tp.mesures.strict-2, retrying (2147483638 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:19.474 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 39 on topic-partition tp.mesures.strict-1, retrying (2147483637 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:20.451 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 40 on topic-partition tp.mesures.strict-1, retrying (2147483636 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:20.452 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 41 on topic-partition tp.mesures.strict-2, retrying (2147483637 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:21.457 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 42 on topic-partition tp.mesures.strict-1, retrying (2147483635 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:21.458 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 42 on topic-partition tp.mesures.strict-2, retrying (2147483636 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:22.435 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 43 on topic-partition tp.mesures.strict-1, retrying (2147483634 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:22.436 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 44 on topic-partition tp.mesures.strict-2, retrying (2147483635 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:23.444 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 45 on topic-partition tp.mesures.strict-1, retrying (2147483633 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:23.444 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 45 on topic-partition tp.mesures.strict-2, retrying (2147483634 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:24.453 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 46 on topic-partition tp.mesures.strict-1, retrying (2147483632 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:24.453 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 46 on topic-partition tp.mesures.strict-2, retrying (2147483633 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:25.337 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 47 on topic-partition tp.mesures.strict-2, retrying (2147483632 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:25.460 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 48 on topic-partition tp.mesures.strict-1, retrying (2147483631 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:26.329 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 49 on topic-partition tp.mesures.strict-2, retrying (2147483631 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:26.468 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 50 on topic-partition tp.mesures.strict-1, retrying (2147483630 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:27.337 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 51 on topic-partition tp.mesures.strict-2, retrying (2147483630 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:27.477 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 52 on topic-partition tp.mesures.strict-1, retrying (2147483629 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:28.004 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-2 35.8°C : Expiring 1 record(s) for tp.mesures.strict-1:15014 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:28.004 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-2' and payload='35.8' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 1 record(s) for tp.mesures.strict-1:15014 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:28.267 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 53 on topic-partition tp.mesures.strict-1, retrying (2147483645 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:28.298 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 54 on topic-partition tp.mesures.strict-2, retrying (2147483629 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:28.484 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 55 on topic-partition tp.mesures.strict-1, retrying (2147483644 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:28.918 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 56 on topic-partition tp.mesures.strict-1, retrying (2147483643 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:28.994 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-3 18.7°C : Expiring 1 record(s) for tp.mesures.strict-2:15012 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:28.994 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-3' and payload='18.7' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 1 record(s) for tp.mesures.strict-2:15012 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:29.305 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 57 on topic-partition tp.mesures.strict-2, retrying (2147483645 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:29.538 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 58 on topic-partition tp.mesures.strict-2, retrying (2147483644 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:29.833 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 59 on topic-partition tp.mesures.strict-1, retrying (2147483642 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:29.988 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 60 on topic-partition tp.mesures.strict-2, retrying (2147483643 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:30.002 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-1 24.0°C : Expiring 1 record(s) for tp.mesures.strict-1:15012 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:30.002 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-1' and payload='24.0' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 1 record(s) for tp.mesures.strict-1:15012 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:30.700 INFO  [afka-producer-1] TransactionManager     : [Producer clientId=tp-kafka-producer-1] No inflight batches remaining for tp.mesures.strict-1, last ack'd sequence for partition is 6, next sequence is 9. Going to bump epoch and reset sequence numbers.
+20:13:30.700 INFO  [afka-producer-1] TransactionManager     : [Producer clientId=tp-kafka-producer-1] ProducerId set to 2 with epoch 1
+20:13:30.702 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 61 on topic-partition tp.mesures.strict-1, retrying (2147483646 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:30.825 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 62 on topic-partition tp.mesures.strict-1, retrying (2147483645 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:30.826 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 63 on topic-partition tp.mesures.strict-2, retrying (2147483642 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:30.995 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-3 31.7°C : Expiring 1 record(s) for tp.mesures.strict-2:15013 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:30.995 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-3' and payload='31.7' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 1 record(s) for tp.mesures.strict-2:15013 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:30.995 INFO  [afka-producer-1] TransactionManager     : [Producer clientId=tp-kafka-producer-1] No inflight batches remaining for tp.mesures.strict-2, last ack'd sequence for partition is 3, next sequence is 6. Going to bump epoch and reset sequence numbers.
+20:13:30.995 INFO  [afka-producer-1] TransactionManager     : [Producer clientId=tp-kafka-producer-1] ProducerId set to 2 with epoch 2
+20:13:30.996 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 64 on topic-partition tp.mesures.strict-2, retrying (2147483646 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:31.042 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 65 on topic-partition tp.mesures.strict-1, retrying (2147483644 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:31.104 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 66 on topic-partition tp.mesures.strict-2, retrying (2147483645 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:31.321 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 67 on topic-partition tp.mesures.strict-2, retrying (2147483644 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:31.460 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 68 on topic-partition tp.mesures.strict-1, retrying (2147483643 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:31.755 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 69 on topic-partition tp.mesures.strict-2, retrying (2147483643 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:32.002 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-3 19.5°C : Expiring 6 record(s) for tp.mesures.strict-2:15012 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.002 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-3' and payload='19.5' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 6 record(s) for tp.mesures.strict-2:15012 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.002 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-3 26.9°C : Expiring 6 record(s) for tp.mesures.strict-2:15012 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.002 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-3' and payload='26.9' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 6 record(s) for tp.mesures.strict-2:15012 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.002 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-3 33.4°C : Expiring 6 record(s) for tp.mesures.strict-2:15012 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.002 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-3' and payload='33.4' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 6 record(s) for tp.mesures.strict-2:15012 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.002 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-3 20.8°C : Expiring 6 record(s) for tp.mesures.strict-2:15012 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.002 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-3' and payload='20.8' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 6 record(s) for tp.mesures.strict-2:15012 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.003 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-3 30.5°C : Expiring 6 record(s) for tp.mesures.strict-2:15012 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.003 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-3' and payload='30.5' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 6 record(s) for tp.mesures.strict-2:15012 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.003 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-3 29.3°C : Expiring 6 record(s) for tp.mesures.strict-2:15012 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.003 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-3' and payload='29.3' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 6 record(s) for tp.mesures.strict-2:15012 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.297 INFO  [afka-producer-1] TransactionManager     : [Producer clientId=tp-kafka-producer-1] No inflight batches remaining for tp.mesures.strict-2, last ack'd sequence for partition is -1, next sequence is 6. Going to bump epoch and reset sequence numbers.
+20:13:32.297 INFO  [afka-producer-1] TransactionManager     : [Producer clientId=tp-kafka-producer-1] ProducerId set to 2 with epoch 3
+20:13:32.298 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 70 on topic-partition tp.mesures.strict-1, retrying (2147483642 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:32.995 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-1 22.6°C : Expiring 8 record(s) for tp.mesures.strict-1:15013 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.995 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-1' and payload='22.6' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 8 record(s) for tp.mesures.strict-1:15013 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.995 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-2 30.8°C : Expiring 8 record(s) for tp.mesures.strict-1:15013 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.995 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-2' and payload='30.8' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 8 record(s) for tp.mesures.strict-1:15013 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.995 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-1 34.5°C : Expiring 8 record(s) for tp.mesures.strict-1:15013 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.995 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-1' and payload='34.5' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 8 record(s) for tp.mesures.strict-1:15013 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.995 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-2 31.2°C : Expiring 8 record(s) for tp.mesures.strict-1:15013 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.995 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-2' and payload='31.2' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 8 record(s) for tp.mesures.strict-1:15013 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.995 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-2 31.9°C : Expiring 8 record(s) for tp.mesures.strict-1:15013 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.995 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-2' and payload='31.9' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 8 record(s) for tp.mesures.strict-1:15013 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.995 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-2 21.9°C : Expiring 8 record(s) for tp.mesures.strict-1:15013 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.995 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-2' and payload='21.9' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 8 record(s) for tp.mesures.strict-1:15013 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.995 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-1 24.7°C : Expiring 8 record(s) for tp.mesures.strict-1:15013 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.995 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-1' and payload='24.7' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 8 record(s) for tp.mesures.strict-1:15013 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.995 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-1 33.8°C : Expiring 8 record(s) for tp.mesures.strict-1:15013 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:32.995 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-1' and payload='33.8' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 8 record(s) for tp.mesures.strict-1:15013 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:33.228 INFO  [afka-producer-1] TransactionManager     : [Producer clientId=tp-kafka-producer-1] No inflight batches remaining for tp.mesures.strict-1, last ack'd sequence for partition is -1, next sequence is 8. Going to bump epoch and reset sequence numbers.
+20:13:33.228 INFO  [afka-producer-1] TransactionManager     : [Producer clientId=tp-kafka-producer-1] ProducerId set to 2 with epoch 4
+20:13:33.229 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 71 on topic-partition tp.mesures.strict-1, retrying (2147483646 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:33.353 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 72 on topic-partition tp.mesures.strict-1, retrying (2147483645 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:33.570 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 73 on topic-partition tp.mesures.strict-1, retrying (2147483644 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:33.990 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 74 on topic-partition tp.mesures.strict-1, retrying (2147483643 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:34.920 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 75 on topic-partition tp.mesures.strict-1, retrying (2147483642 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:34.921 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 76 on topic-partition tp.mesures.strict-1, retrying (2147483646 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:35.929 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 77 on topic-partition tp.mesures.strict-1, retrying (2147483641 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:36.006 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 78 on topic-partition tp.mesures.strict-2, retrying (2147483646 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:36.114 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 79 on topic-partition tp.mesures.strict-2, retrying (2147483645 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:36.347 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 80 on topic-partition tp.mesures.strict-2, retrying (2147483644 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:36.750 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 81 on topic-partition tp.mesures.strict-2, retrying (2147483643 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:36.936 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 82 on topic-partition tp.mesures.strict-1, retrying (2147483640 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:37.695 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 83 on topic-partition tp.mesures.strict-2, retrying (2147483642 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:37.942 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 84 on topic-partition tp.mesures.strict-1, retrying (2147483639 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:38.702 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 85 on topic-partition tp.mesures.strict-2, retrying (2147483641 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:38.950 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 86 on topic-partition tp.mesures.strict-1, retrying (2147483638 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:39.710 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 87 on topic-partition tp.mesures.strict-2, retrying (2147483640 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:39.711 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 88 on topic-partition tp.mesures.strict-2, retrying (2147483646 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:39.958 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 89 on topic-partition tp.mesures.strict-1, retrying (2147483637 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:40.718 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 90 on topic-partition tp.mesures.strict-2, retrying (2147483639 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:40.965 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 91 on topic-partition tp.mesures.strict-1, retrying (2147483636 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:41.663 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 92 on topic-partition tp.mesures.strict-2, retrying (2147483638 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:41.973 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 93 on topic-partition tp.mesures.strict-1, retrying (2147483635 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:42.671 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 94 on topic-partition tp.mesures.strict-2, retrying (2147483637 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:42.981 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 95 on topic-partition tp.mesures.strict-1, retrying (2147483634 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:43.679 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 96 on topic-partition tp.mesures.strict-2, retrying (2147483636 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:43.959 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 97 on topic-partition tp.mesures.strict-1, retrying (2147483633 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:44.688 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 98 on topic-partition tp.mesures.strict-2, retrying (2147483635 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:44.968 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 99 on topic-partition tp.mesures.strict-1, retrying (2147483632 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:45.697 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 100 on topic-partition tp.mesures.strict-2, retrying (2147483634 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:45.976 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 101 on topic-partition tp.mesures.strict-1, retrying (2147483631 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:45.990 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-1 25.9°C : Expiring 3 record(s) for tp.mesures.strict-1:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:45.990 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-1' and payload='25.9' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 3 record(s) for tp.mesures.strict-1:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:45.990 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-1 34.8°C : Expiring 3 record(s) for tp.mesures.strict-1:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:45.990 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-1' and payload='34.8' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 3 record(s) for tp.mesures.strict-1:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:45.990 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-2 35.0°C : Expiring 3 record(s) for tp.mesures.strict-1:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:45.990 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-2' and payload='35.0' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 3 record(s) for tp.mesures.strict-1:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:45.992 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 102 on topic-partition tp.mesures.strict-1, retrying (2147483645 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:46.223 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 103 on topic-partition tp.mesures.strict-1, retrying (2147483644 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:46.658 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 104 on topic-partition tp.mesures.strict-1, retrying (2147483643 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:46.658 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 104 on topic-partition tp.mesures.strict-2, retrying (2147483633 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:47.526 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 105 on topic-partition tp.mesures.strict-1, retrying (2147483642 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:47.666 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 106 on topic-partition tp.mesures.strict-2, retrying (2147483632 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:48.533 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 107 on topic-partition tp.mesures.strict-1, retrying (2147483641 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:48.533 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 107 on topic-partition tp.mesures.strict-2, retrying (2147483631 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:48.996 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-1 26.8°C : Expiring 1 record(s) for tp.mesures.strict-1:15007 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:48.996 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-1' and payload='26.8' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 1 record(s) for tp.mesures.strict-1:15007 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:49.447 INFO  [afka-producer-1] TransactionManager     : [Producer clientId=tp-kafka-producer-1] No inflight batches remaining for tp.mesures.strict-1, last ack'd sequence for partition is -1, next sequence is 4. Going to bump epoch and reset sequence numbers.
+20:13:49.447 INFO  [afka-producer-1] TransactionManager     : [Producer clientId=tp-kafka-producer-1] ProducerId set to 2 with epoch 5
+20:13:49.449 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 108 on topic-partition tp.mesures.strict-1, retrying (2147483646 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:49.449 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 108 on topic-partition tp.mesures.strict-2, retrying (2147483630 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:49.557 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 109 on topic-partition tp.mesures.strict-1, retrying (2147483645 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:49.792 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 110 on topic-partition tp.mesures.strict-1, retrying (2147483644 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:49.992 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-2 23.1°C : Expiring 9 record(s) for tp.mesures.strict-1:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:49.992 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-2' and payload='23.1' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 9 record(s) for tp.mesures.strict-1:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:49.992 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-2 25.9°C : Expiring 9 record(s) for tp.mesures.strict-1:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:49.993 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-2' and payload='25.9' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 9 record(s) for tp.mesures.strict-1:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:49.993 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-2 18.9°C : Expiring 9 record(s) for tp.mesures.strict-1:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:49.993 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-2' and payload='18.9' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 9 record(s) for tp.mesures.strict-1:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:49.993 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-2 24.4°C : Expiring 9 record(s) for tp.mesures.strict-1:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:49.993 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-2' and payload='24.4' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 9 record(s) for tp.mesures.strict-1:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:49.993 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-2 35.6°C : Expiring 9 record(s) for tp.mesures.strict-1:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:49.993 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-2' and payload='35.6' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 9 record(s) for tp.mesures.strict-1:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:49.993 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-2 22.5°C : Expiring 9 record(s) for tp.mesures.strict-1:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:49.993 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-2' and payload='22.5' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 9 record(s) for tp.mesures.strict-1:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:49.993 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-1 35.4°C : Expiring 9 record(s) for tp.mesures.strict-1:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:49.993 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-1' and payload='35.4' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 9 record(s) for tp.mesures.strict-1:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:49.993 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-2 34.3°C : Expiring 9 record(s) for tp.mesures.strict-1:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:49.993 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-2' and payload='34.3' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 9 record(s) for tp.mesures.strict-1:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:49.993 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-2 35.8°C : Expiring 9 record(s) for tp.mesures.strict-1:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:49.993 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-2' and payload='35.8' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 9 record(s) for tp.mesures.strict-1:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:49.993 INFO  [afka-producer-1] TransactionManager     : [Producer clientId=tp-kafka-producer-1] No inflight batches remaining for tp.mesures.strict-1, last ack'd sequence for partition is -1, next sequence is 9. Going to bump epoch and reset sequence numbers.
+20:13:49.993 INFO  [afka-producer-1] TransactionManager     : [Producer clientId=tp-kafka-producer-1] ProducerId set to 2 with epoch 6
+20:13:50.009 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 111 on topic-partition tp.mesures.strict-1, retrying (2147483646 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:50.133 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 112 on topic-partition tp.mesures.strict-1, retrying (2147483645 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:50.381 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 113 on topic-partition tp.mesures.strict-1, retrying (2147483644 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:50.458 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 114 on topic-partition tp.mesures.strict-2, retrying (2147483629 attempts left). Error: NOT_ENOUGH_REPLICAS
+20:13:50.817 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-1 32.5°C -> partition=1 offset=68
+20:13:50.818 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-1 partition=1 offset=68 valeur=32.5
+20:13:50.818 WARN  [ntainer#1-0-C-1] MesureListener         : [ALERTE] capteur=CAPT-1 : 32.5°C
+20:13:51.000 ERROR [afka-producer-1] Simulateur             : ÉCHEC CAPT-3 35.5°C : Expiring 1 record(s) for tp.mesures.strict-2:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:51.000 ERROR [afka-producer-1] oggingProducerListener : Exception thrown when sending a message with key='CAPT-3' and payload='35.5' to topic tp.mesures.strict:
+org.apache.kafka.common.errors.TimeoutException: Expiring 1 record(s) for tp.mesures.strict-2:15011 ms has passed since batch creation. The request has not been sent, or no server response has been received yet.
+20:13:51.003 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-1 22.9°C -> partition=1 offset=69
+20:13:51.003 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-1 partition=1 offset=69 valeur=22.9
+20:13:51.008 WARN  [afka-producer-1] Sender                 : [Producer clientId=tp-kafka-producer-1] Got error produce response with correlation id 117 on topic-partition tp.mesures.strict-2, retrying (2147483645 attempts left). Error: OUT_OF_ORDER_SEQUENCE_NUMBER
+20:13:51.008 INFO  [afka-producer-1] TransactionManager     : [Producer clientId=tp-kafka-producer-1] ProducerId set to 2 with epoch 7
+20:13:51.008 INFO  [afka-producer-1] ProducerBatch          : Resetting sequence number of batch with current sequence 1 for partition tp.mesures.strict-2 to 0
+20:13:51.235 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 21.4°C -> partition=2 offset=32
+20:13:51.235 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=32 valeur=21.4
+20:13:51.237 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 21.5°C -> partition=2 offset=33
+20:13:51.237 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 25.6°C -> partition=2 offset=34
+20:13:51.237 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 31.3°C -> partition=2 offset=35
+20:13:51.237 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 34.6°C -> partition=2 offset=36
+20:13:51.243 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=33 valeur=21.5
+20:13:51.243 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=34 valeur=25.6
+20:13:51.243 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=35 valeur=31.3
+20:13:51.243 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=36 valeur=34.6
+20:13:51.244 WARN  [ntainer#1-0-C-1] MesureListener         : [ALERTE] capteur=CAPT-3 : 31.3°C
+20:13:51.244 WARN  [ntainer#1-0-C-1] MesureListener         : [ALERTE] capteur=CAPT-3 : 34.6°C
+20:13:51.996 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 31.0°C -> partition=2 offset=37
+20:13:51.997 WARN  [ntainer#1-0-C-1] MesureListener         : [ALERTE] capteur=CAPT-3 : 31.0°C
+20:13:51.997 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=37 valeur=31.0
+20:13:53.005 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 22.6°C -> partition=2 offset=38
+20:13:53.005 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=38 valeur=22.6
+20:13:53.998 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-2 24.5°C -> partition=1 offset=70
+20:13:53.998 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-2 partition=1 offset=70 valeur=24.5
+20:13:55.006 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-2 32.8°C -> partition=1 offset=71
+20:13:55.007 WARN  [ntainer#1-0-C-1] MesureListener         : [ALERTE] capteur=CAPT-2 : 32.8°C
+20:13:55.007 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-2 partition=1 offset=71 valeur=32.8
+20:13:55.998 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-2 24.6°C -> partition=1 offset=72
+20:13:55.998 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-2 partition=1 offset=72 valeur=24.6
+20:13:57.006 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 34.3°C -> partition=2 offset=39
+20:13:57.006 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=39 valeur=34.3
+20:13:57.006 WARN  [ntainer#1-0-C-1] MesureListener         : [ALERTE] capteur=CAPT-3 : 34.3°C
+20:13:57.997 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-1 36.0°C -> partition=1 offset=73
+20:13:57.998 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-1 partition=1 offset=73 valeur=36.0
+20:13:57.998 WARN  [ntainer#1-0-C-1] MesureListener         : [ALERTE] capteur=CAPT-1 : 36.0°C
+20:13:59.005 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 29.8°C -> partition=2 offset=40
+20:13:59.005 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=40 valeur=29.8
+20:13:59.997 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 31.7°C -> partition=2 offset=41
+20:13:59.997 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=41 valeur=31.7
+20:13:59.997 WARN  [ntainer#1-0-C-1] MesureListener         : [ALERTE] capteur=CAPT-3 : 31.7°C
+20:14:01.004 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-2 23.6°C -> partition=1 offset=74
+20:14:01.004 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-2 partition=1 offset=74 valeur=23.6
+20:14:01.997 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 32.4°C -> partition=2 offset=42
+20:14:01.997 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=42 valeur=32.4
+20:14:01.997 WARN  [ntainer#1-0-C-1] MesureListener         : [ALERTE] capteur=CAPT-3 : 32.4°C
+20:14:03.005 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 31.8°C -> partition=2 offset=43
+20:14:03.005 WARN  [ntainer#1-0-C-1] MesureListener         : [ALERTE] capteur=CAPT-3 : 31.8°C
+20:14:03.005 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=43 valeur=31.8
+20:14:03.997 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-2 20.0°C -> partition=1 offset=75
+20:14:03.997 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-2 partition=1 offset=75 valeur=20.0
+20:14:05.005 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 30.7°C -> partition=2 offset=44
+20:14:05.005 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=44 valeur=30.7
+20:14:05.005 WARN  [ntainer#1-0-C-1] MesureListener         : [ALERTE] capteur=CAPT-3 : 30.7°C
+20:14:05.998 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 27.6°C -> partition=2 offset=45
+20:14:05.998 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=45 valeur=27.6
+20:14:07.005 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 20.3°C -> partition=2 offset=46
+20:14:07.006 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=46 valeur=20.3
+20:14:07.997 INFO  [afka-producer-1] Simulateur             : envoyé CAPT-3 18.2°C -> partition=2 offset=47
+20:14:07.998 INFO  [ntainer#0-0-C-1] MesureListener         : [AFFICHAGE] capteur=CAPT-3 partition=2 offset=47 valeur=18.2

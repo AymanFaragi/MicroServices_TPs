@@ -1,0 +1,49 @@
+# Cluster Kafka KRaft : 1 contrôleur + 2 brokers (localhost:39092 et localhost:39093)
+x-kafka-commun: &commun
+  image: apache/kafka:4.1.0
+  environment: &env-commun
+    CLUSTER_ID: MkU3OEVBNTcwNTJENDM2Qk
+    KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+    KAFKA_CONTROLLER_QUORUM_VOTERS: 3@controller:9093
+    KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,EXTERNAL:PLAINTEXT,INTERNAL:PLAINTEXT
+    KAFKA_INTER_BROKER_LISTENER_NAME: INTERNAL
+    KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 2
+    KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 2
+    KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+    KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+
+services:
+  controller:
+    <<: *commun
+    container_name: tp-cluster-controller
+    environment:
+      <<: *env-commun
+      KAFKA_NODE_ID: 3
+      KAFKA_PROCESS_ROLES: controller
+      KAFKA_LISTENERS: CONTROLLER://:9093
+
+  kafka-1:
+    <<: *commun
+    container_name: tp-cluster-kafka-1
+    depends_on: [controller]
+    ports:
+      - "39092:39092"
+    environment:
+      <<: *env-commun
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker
+      KAFKA_LISTENERS: EXTERNAL://:39092,INTERNAL://:29092
+      KAFKA_ADVERTISED_LISTENERS: EXTERNAL://localhost:39092,INTERNAL://kafka-1:29092
+
+  kafka-2:
+    <<: *commun
+    container_name: tp-cluster-kafka-2
+    depends_on: [controller]
+    ports:
+      - "39093:39093"
+    environment:
+      <<: *env-commun
+      KAFKA_NODE_ID: 2
+      KAFKA_PROCESS_ROLES: broker
+      KAFKA_LISTENERS: EXTERNAL://:39093,INTERNAL://:29092
+      KAFKA_ADVERTISED_LISTENERS: EXTERNAL://localhost:39093,INTERNAL://kafka-2:29092

@@ -1,0 +1,11 @@
+services:
+  artemis:
+    image: apache/artemis:2.57.0
+    container_name: tp-artemis
+    ports:
+      - "61616:61616"   # protocole JMS (CORE)
+      - "8161:8161"     # console web
+    environment:
+      ARTEMIS_USER: admin
+      ARTEMIS_PASSWORD: admin
+      ANONYMOUS_LOGIN: "true"   # accès anonyme autorisé
