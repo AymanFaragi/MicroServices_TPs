@@ -1,0 +1,31 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: service-commandes
+  artemis:
+    mode: embedded
+  batch:
+    job:
+      enabled: false
+    jdbc:
+      initialize-schema: always
+      isolation-level-for-create: default
+
+integration:
+  url: http://localhost:8082/api/commandes
+
+management:
+  info:
+    env:
+      enabled: true
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+
+info:
+  app:
+    name: service-commandes
+    version: 1.0.0
