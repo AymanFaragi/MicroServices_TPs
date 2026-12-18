@@ -1,0 +1,39 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: integration-commandes
+
+produits:
+  url: http://localhost:8083/api/produits
+
+keycloak:
+  token-uri: http://localhost:8180/realms/soa/protocol/openid-connect/token
+  client-id: commande-client
+  client-secret: ${KEYCLOAK_CLIENT_SECRET}
+
+commandes:
+  url: http://localhost:8080/ws
+
+ws:
+  security:
+    client1:
+      password: ${CLIENT1_PASSWORD}
+
+management:
+  info:
+    env:
+      enabled: true
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: always
+
+info:
+  app:
+    name: integration-commandes
+    version: 1.0.0

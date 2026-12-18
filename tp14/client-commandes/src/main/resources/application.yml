@@ -1,0 +1,9 @@
+spring:
+  main:
+    web-application-type: none
+    banner-mode: off
+
+ws:
+  security:
+    client1:
+      password: ${CLIENT1_PASSWORD}
