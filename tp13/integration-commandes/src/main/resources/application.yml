@@ -6,7 +6,7 @@ spring:
     name: integration-commandes
 
 produits:
-  url: http://localhost:8081/api/produits
+  url: http://localhost:8083/api/produits
 
 commandes:
   url: http://localhost:8080/ws
