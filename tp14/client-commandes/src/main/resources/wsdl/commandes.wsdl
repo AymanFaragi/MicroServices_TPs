@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><wsdl:definitions xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:sch="http://example.com/commandes" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tns="http://example.com/commandes" targetNamespace="http://example.com/commandes">
+  <wsdl:types>
+    <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified" targetNamespace="http://example.com/commandes">
+
+    <xs:element name="getCommandeRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="id" type="xs:long"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="getCommandeResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="client" type="xs:string"/>
+                <xs:element name="montant" type="xs:decimal"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="creerCommandeRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="client" type="xs:string"/>
+                <xs:element name="produitId" type="xs:long"/>
+                <xs:element name="quantite" type="xs:int"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="creerCommandeResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="id" type="xs:long"/>
+                <xs:element name="statut" type="xs:string"/>
+                <xs:element name="message" type="xs:string"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="lancerImportRequest">
+        <xs:complexType>
+            <xs:sequence/>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="lancerImportResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="statut" type="xs:string"/>
+                <xs:element name="lues" type="xs:long"/>
+                <xs:element name="enregistrees" type="xs:long"/>
+                <xs:element name="rejetees" type="xs:long"/>
+                <xs:element name="ignorees" type="xs:long"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>
+  </wsdl:types>
+  <wsdl:message name="lancerImportRequest">
+    <wsdl:part element="tns:lancerImportRequest" name="lancerImportRequest">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getCommandeResponse">
+    <wsdl:part element="tns:getCommandeResponse" name="getCommandeResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="creerCommandeRequest">
+    <wsdl:part element="tns:creerCommandeRequest" name="creerCommandeRequest">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="lancerImportResponse">
+    <wsdl:part element="tns:lancerImportResponse" name="lancerImportResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getCommandeRequest">
+    <wsdl:part element="tns:getCommandeRequest" name="getCommandeRequest">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="creerCommandeResponse">
+    <wsdl:part element="tns:creerCommandeResponse" name="creerCommandeResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="CommandesPort">
+    <wsdl:operation name="lancerImport">
+      <wsdl:input message="tns:lancerImportRequest" name="lancerImportRequest">
+    </wsdl:input>
+      <wsdl:output message="tns:lancerImportResponse" name="lancerImportResponse">
+    </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getCommande">
+      <wsdl:input message="tns:getCommandeRequest" name="getCommandeRequest">
+    </wsdl:input>
+      <wsdl:output message="tns:getCommandeResponse" name="getCommandeResponse">
+    </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="creerCommande">
+      <wsdl:input message="tns:creerCommandeRequest" name="creerCommandeRequest">
+    </wsdl:input>
+      <wsdl:output message="tns:creerCommandeResponse" name="creerCommandeResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="CommandesPortSoap11" type="tns:CommandesPort">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="lancerImport">
+      <soap:operation soapAction=""/>
+      <wsdl:input name="lancerImportRequest">
+        <soap:body use="literal"/>
+      </wsdl:input>
+      <wsdl:output name="lancerImportResponse">
+        <soap:body use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getCommande">
+      <soap:operation soapAction=""/>
+      <wsdl:input name="getCommandeRequest">
+        <soap:body use="literal"/>
+      </wsdl:input>
+      <wsdl:output name="getCommandeResponse">
+        <soap:body use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="creerCommande">
+      <soap:operation soapAction=""/>
+      <wsdl:input name="creerCommandeRequest">
+        <soap:body use="literal"/>
+      </wsdl:input>
+      <wsdl:output name="creerCommandeResponse">
+        <soap:body use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="CommandesPortService">
+    <wsdl:port binding="tns:CommandesPortSoap11" name="CommandesPortSoap11">
+      <soap:address location="http://localhost:8080/ws"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>
