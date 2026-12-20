@@ -2,7 +2,6 @@ package com.example.servicecommandes;
 
 import java.io.Serializable;
 import java.math.BigDecimal;
-import java.time.OffsetDateTime;
 
 public class Commande implements Serializable {
 
@@ -12,7 +11,6 @@ public class Commande implements Serializable {
     private int quantite;
     private BigDecimal montant;
     private String statut;
-    private OffsetDateTime dateCreation = OffsetDateTime.now();
 
     public Commande() {
     }
@@ -43,9 +41,6 @@ public class Commande implements Serializable {
 
     public String getStatut() { return statut; }
     public void setStatut(String statut) { this.statut = statut; }
-
-    public OffsetDateTime getDateCreation() { return dateCreation; }
-    public void setDateCreation(OffsetDateTime dateCreation) { this.dateCreation = dateCreation; }
 
     @Override
     public String toString() {

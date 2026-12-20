@@ -8,18 +8,8 @@ spring:
 produits:
   url: http://localhost:8083/api/produits
 
-keycloak:
-  token-uri: http://localhost:8180/realms/soa/protocol/openid-connect/token
-  client-id: commande-client
-  client-secret: ${KEYCLOAK_CLIENT_SECRET}
-
 commandes:
   url: http://localhost:8080/ws
-
-ws:
-  security:
-    client1:
-      password: ${CLIENT1_PASSWORD}
 
 management:
   info:

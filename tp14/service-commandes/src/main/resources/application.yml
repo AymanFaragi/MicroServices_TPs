@@ -13,11 +13,6 @@ spring:
       initialize-schema: always
       isolation-level-for-create: default
 
-ws:
-  security:
-    client1:
-      password: ${CLIENT1_PASSWORD}
-
 integration:
   url: http://localhost:8082/api/commandes
 

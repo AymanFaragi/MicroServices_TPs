@@ -34,15 +34,11 @@ public class CommandeService {
         commandes.add(new Commande(7L, "Client 2", 2L, 4, new BigDecimal("62.00"), "VALIDEE"));
     }
 
-    public Commande trouver(Long id) {
-        return commandes.stream()
+    public GetCommandeResponse chercher(Long id) {
+        Commande commande = commandes.stream()
                 .filter(c -> c.getId().equals(id))
                 .findFirst()
                 .orElseThrow(() -> new CommandeIntrouvableException(id));
-    }
-
-    public GetCommandeResponse chercher(Long id) {
-        Commande commande = trouver(id);
         GetCommandeResponse reponse = new GetCommandeResponse();
         reponse.setClient(commande.getClient());
         reponse.setMontant(commande.getMontant());

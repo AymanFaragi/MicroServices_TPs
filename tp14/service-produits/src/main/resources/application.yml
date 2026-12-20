@@ -4,11 +4,6 @@ server:
 spring:
   application:
     name: service-produits
-  security:
-    oauth2:
-      resourceserver:
-        jwt:
-          issuer-uri: http://localhost:8180/realms/soa
 
 management:
   info:
@@ -17,12 +12,15 @@ management:
   endpoints:
     web:
       exposure:
-        include: health, info, metrics, prometheus
-  endpoint:
-    health:
-      show-details: when-authorized
+        include: health,info,metrics
 
 info:
   app:
     name: service-produits
-    version: 2.0.0
+    version: 1.0.0
+
+utilisateurs:
+  user:
+    password: ${USER_PASSWORD}
+  admin:
+    password: ${ADMIN_PASSWORD}

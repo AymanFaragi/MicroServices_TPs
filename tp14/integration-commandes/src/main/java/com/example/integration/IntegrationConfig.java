@@ -21,11 +21,8 @@ import org.springframework.integration.scheduling.PollerMetadata;
 import org.springframework.integration.ws.dsl.Ws;
 import org.springframework.messaging.Message;
 import org.springframework.oxm.jaxb.Jaxb2Marshaller;
-import org.springframework.web.client.RestTemplate;
-import org.springframework.ws.soap.security.wss4j2.Wss4jSecurityInterceptor;
 
 import java.math.BigDecimal;
-import java.util.List;
 
 @Configuration
 @EnableIntegration
@@ -87,18 +84,11 @@ public class IntegrationConfig {
     }
 
     @Bean
-    RestTemplate restTemplateProduits(JetonInterceptor jetonInterceptor) {
-        RestTemplate restTemplate = new RestTemplate();
-        restTemplate.setInterceptors(List.of(jetonInterceptor));
-        return restTemplate;
-    }
-
-    @Bean
-    IntegrationFlow fluxCommande(@Value("${produits.url}") String produitsUrl, RestTemplate restTemplateProduits) {
+    IntegrationFlow fluxCommande(@Value("${produits.url}") String produitsUrl) {
         return IntegrationFlow.from("commandeInput")
                 .filter(Commande.class, c -> c.getQuantite() > 0, f -> f.discardChannel("commandesRejetees"))
                 .enrichHeaders(h -> h.headerFunction("commande", Message::getPayload))
-                .handle(Http.outboundGateway(produitsUrl + "/{id}", restTemplateProduits)
+                .handle(Http.outboundGateway(produitsUrl + "/{id}")
                         .uriVariable("id", "payload.produitId")
                         .httpMethod(HttpMethod.GET)
                         .expectedResponseType(Produit.class))
@@ -123,17 +113,7 @@ public class IntegrationConfig {
     }
 
     @Bean
-    Wss4jSecurityInterceptor securityInterceptor(@Value("${ws.security.client1.password}") String motDePasse) {
-        Wss4jSecurityInterceptor interceptor = new Wss4jSecurityInterceptor();
-        interceptor.setSecurementActions("Timestamp UsernameToken");
-        interceptor.setSecurementUsername("client1");
-        interceptor.setSecurementPassword(motDePasse);
-        return interceptor;
-    }
-
-    @Bean
-    IntegrationFlow fluxConsultation(@Value("${commandes.url}") String commandesUrl, Jaxb2Marshaller marshaller,
-                                     Wss4jSecurityInterceptor securityInterceptor) {
+    IntegrationFlow fluxConsultation(@Value("${commandes.url}") String commandesUrl, Jaxb2Marshaller marshaller) {
         return IntegrationFlow.from(Http.inboundGateway("/api/commandes/{id}")
                         .requestMapping(m -> m.methods(HttpMethod.GET))
                         .payloadExpression("#pathVariables.id"))
@@ -142,8 +122,7 @@ public class IntegrationConfig {
                     requete.setId(Long.parseLong(id));
                     return requete;
                 })
-                .handle(Ws.marshallingOutboundGateway().uri(commandesUrl).marshaller(marshaller)
-                        .interceptors(securityInterceptor))
+                .handle(Ws.marshallingOutboundGateway().uri(commandesUrl).marshaller(marshaller))
                 .transform(GetCommandeResponse.class, r -> new CommandeDto(r.getClient(), r.getMontant()))
                 .transform(Transformers.toJson())
                 .get();

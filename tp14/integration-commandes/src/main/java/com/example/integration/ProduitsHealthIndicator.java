@@ -10,12 +10,11 @@ import org.springframework.web.client.RestClientException;
 @Component
 public class ProduitsHealthIndicator implements HealthIndicator {
 
-    private final RestClient client;
+    private final RestClient client = RestClient.create();
     private final String url;
 
-    public ProduitsHealthIndicator(@Value("${produits.url}") String url, JetonInterceptor jetonInterceptor) {
+    public ProduitsHealthIndicator(@Value("${produits.url}") String url) {
         this.url = url;
-        this.client = RestClient.builder().requestInterceptor(jetonInterceptor).build();
     }
 
     @Override
